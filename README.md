@@ -1,16 +1,41 @@
-## Hi there 👋
+# 🔥 Reyna Veronica Villaseñor  
+### Front-End Developer • Responsive Web Design • JavaScript
 
-<!--
-**reynasdev/reynasdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub — this is where I build, break, fix, and level up.  
+I create responsive, mobile-first websites with clean layouts and interactive features.  
+I’m growing fast, learning daily, and building projects that show my skills in real time.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚡ Skills
+- **HTML5**  
+- **CSS3 (Flexbox, Grid, Media Queries)**  
+- **JavaScript (DOM, Events, UI Interactions)**  
+- **VS Code, Git**  
+- **Accessibility & UI/UX Awareness**
+
+---
+
+## 💻 Projects
+### **Responsive Developer Portfolio**
+My personal portfolio showcasing my work and growth as a developer.
+
+### **Technical Documentation Page**
+A clean, structured documentation layout with responsive sections.
+
+### **JavaScript Mini-Apps**
+Small interactive apps that demonstrate DOM manipulation and JS fundamentals.
+
+---
+
+## 🎓 Certifications
+- Responsive Web Design — freeCodeCamp  
+- JavaScript Algorithms & Data Structures — In Progress  
+
+---
+
+## 📍 Location
+San Antonio, TX
+
+## 📫 Contact
+**Email:** reynavillasenor06@gmail.com  
